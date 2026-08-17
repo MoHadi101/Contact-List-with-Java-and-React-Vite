@@ -1,1 +1,2 @@
 frontend/** linguist-vendored
+backend/**/*.java linguist-language=Java
